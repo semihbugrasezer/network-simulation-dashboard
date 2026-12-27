@@ -30,3 +30,7 @@ npm start        # http://localhost:3000
 ```
 
 Built with React and Recharts.
+
+## License
+
+[MIT](LICENSE)
